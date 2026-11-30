@@ -224,3 +224,30 @@ test("guia 'Como eles falam' no aparelho", async () => {
   assert.equal(r.overview.guides[0].sessions, 1);
   await assert.rejects(localApi("/guides/zz"), /não encontrado/);
 });
+
+test("núcleo do inglês falado no aparelho", async () => {
+  setMemoryDB(null);
+  mem.clear();
+  await localApi("/auth/register", { body: { display_name: "Ana" } });
+  await localApi("/me/profiles/en", { method: "PUT", body: { daily_minutes: 45, self_level: "B1" } });
+  await localApi("/plans", { body: { language: "en" } });
+  let act: any = null;
+  let day = 0;
+  for (let i = 1; i <= 10 && !act; i++) {
+    const d: any = await localApi(`/plans/current/days/${i}?language=en`);
+    act = d.activities.find((a: any) => a.type === "core_words");
+    if (act) day = i;
+  }
+  assert.equal(act.params.level, 1);
+  const ov: any = await localApi("/core");
+  assert.equal(ov.words_total, 200);
+  assert.equal(ov.next_level, 1);
+  const lv: any = await localApi("/core/levels/1");
+  const r: any = await localApi("/core/levels/1/complete", { body: { results: lv.words.map((w: any, k: number) => ({ word_id: w.id, rating: k % 2 ? 3 : 2 })),
+    duration_seconds: 300, plan_day: day, plan_activity_id: act.id } });
+  assert.equal(r.reviewed, 20);
+  assert.equal(r.score, 0.5);
+  assert.ok(r.plan_day.activities.find((a: any) => a.id === act.id).done);
+  assert.equal(r.overview.next_level, 2);
+  await assert.rejects(localApi("/core/levels/99"), /não encontrado/);
+});

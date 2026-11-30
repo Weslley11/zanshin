@@ -231,6 +231,13 @@ export function generate(opts: {
         params.map_id = m.id;
         params.mode = rebuild ? "rebuild" : "learn";
         title = rebuild ? `Reconstruir de memória: ${m.title_pt}` : `Mapa mental: ${m.title_pt}`;
+      } else if (t === "core_words") {
+        const levels = CONTENT.core_words.levels as any[];
+        const k = rotation.core_count ?? 0;
+        rotation.core_count = k + 1;
+        const lv = levels[k % levels.length];
+        params.level = lv.level;
+        title = k < levels.length ? `Núcleo do inglês falado ${lv.level}: ${lv.title_pt}` : `Revisar núcleo ${lv.level}: ${lv.title_pt}`;
       } else if (t === "assessment") {
         params.kind = day === 1 && !opts.placement_done ? "placement" : "checkpoint";
         title = params.kind === "placement" ? "Avaliação inicial" : `Avaliação de progresso (dia ${day})`;

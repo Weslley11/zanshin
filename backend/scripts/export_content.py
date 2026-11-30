@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "backend"))
 
 from app.content import (  # noqa: E402
+    core_words,
     course,
     drills,
     en_assessment,
@@ -73,6 +74,7 @@ def build_content() -> dict:
         "us_missions": us_missions.MISSIONS_US,
         "mind_maps": mind_maps.MAPS,
         "speech_guides": speech_guide.GUIDES,
+        "core_words": {"levels": core_words.LEVELS, "evidence_pt": core_words.EVIDENCE_PT},
         "speaking_check": {"prompts": speaking_check.PROMPTS, "seconds": speaking_check.SECONDS, "fillers": sorted(speaking_check.FILLERS),
                            "pt_words": sorted(speaking_check.PT_WORDS), "partners": speaking_check.REAL_PARTNERS},
         "course": {"units": course.UNITS, "lesson_size": course.LESSON_SIZE, "xp_base": course.XP_BASE,

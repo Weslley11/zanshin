@@ -13,6 +13,7 @@ import { completeLesson, lessonFor, overview as courseOverview } from "./course"
 import { completeMap, mapById, overview as mapsOverview } from "./mindMaps";
 import { logReal, saveCheck, speakingOverview } from "./speaking";
 import { completeGuideQuiz, guideFor, guidesOverview } from "./speechGuide";
+import { completeCoreLevel, coreLevel, coreOverview } from "./coreWords";
 import { completeMission, missionFor, overview as missionOverview } from "./missions";
 import { shadowingFeedback } from "./speech";
 import { endSession, getScenario, postMessage, sessionView, startSession } from "./tutor";
@@ -294,6 +295,23 @@ async function route(db: DB, method: string, path: string, q: URLSearchParams, b
         return completeMission(db, m, body ?? {});
       } catch (e: any) {
         throw new ApiError(422, e.message);
+      }
+    }
+  }
+
+  // ------------------------------- Núcleo do inglês falado -------------------------------
+  if (seg[0] === "core") {
+    if (!seg[1]) return coreOverview(db);
+    if (seg[1] === "levels" && seg[2]) {
+      const lv = coreLevel(Number(seg[2]));
+      if (!lv) throw notFound("Nível não encontrado.");
+      if (!seg[3]) return lv;
+      if (seg[3] === "complete" && method === "POST") {
+        try {
+          return completeCoreLevel(db, lv, body ?? {});
+        } catch (e: any) {
+          throw new ApiError(422, e.message);
+        }
       }
     }
   }

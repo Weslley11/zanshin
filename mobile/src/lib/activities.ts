@@ -2,7 +2,7 @@ import type { Activity } from "./types";
 
 export const ACTIVITY_ICONS: Record<string, string> = {
   vocab_review: "🗂️", listening: "🎧", shadowing: "🔁", quick_response: "⚡", sentence_building: "🧩",
-  think_in_english: "💭", india_mission: "🧭", us_mission: "❄️", turbo: "🚀", mind_map: "🧠", speaking_check: "🎙️", conversation: "💬", scenario: "🎭", error_review: "🩹", assessment: "📊",
+  think_in_english: "💭", india_mission: "🧭", us_mission: "❄️", turbo: "🚀", mind_map: "🧠", core_words: "🔤", speaking_check: "🎙️", conversation: "💬", scenario: "🎭", error_review: "🩹", assessment: "📊",
 };
 
 /** Ícone (Ionicons) e gradiente de cada tipo de atividade. */
@@ -12,7 +12,7 @@ export const ACTIVITY_STYLE: Record<string, { icon: string; gradient: string }> 
   sentence_building: { icon: "extension-puzzle", gradient: "unlock" }, think_in_english: { icon: "bulb", gradient: "unlock" },
   india_mission: { icon: "flag", gradient: "india" }, us_mission: { icon: "snow", gradient: "usa" },
   turbo: { icon: "rocket", gradient: "unlock" }, mind_map: { icon: "git-network", gradient: "maps" },
-  speaking_check: { icon: "speedometer", gradient: "speak" },
+  speaking_check: { icon: "speedometer", gradient: "speak" }, core_words: { icon: "text", gradient: "vocab" },
   conversation: { icon: "chatbubbles", gradient: "tutor" }, scenario: { icon: "airplane", gradient: "scenarios" },
   error_review: { icon: "construct", gradient: "errors" }, assessment: { icon: "ribbon", gradient: "assessment" },
 };
@@ -48,6 +48,8 @@ export function activityHref(a: Activity, day: number): { pathname: string; para
         : { pathname: "/mapas", params: base };
     case "speaking_check":
       return { pathname: "/fala", params: base };
+    case "core_words":
+      return { pathname: "/nucleo/[level]", params: { ...base, level: String(a.params.level ?? 1) } };
     case "assessment":
       return { pathname: "/assessment", params: { ...base, kind: a.params.kind ?? "checkpoint" } };
     case "scenario":
