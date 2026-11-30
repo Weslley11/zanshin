@@ -59,6 +59,8 @@ function RootStack() {
         <Stack.Screen name="turbo" options={{ title: "Turbo" }} />
         <Stack.Screen name="fala" options={{ title: "Medidor de fala" }} />
         <Stack.Screen name="guia" options={{ title: "Como eles falam" }} />
+        <Stack.Screen name="nucleo/index" options={{ title: "Núcleo do inglês falado" }} />
+        <Stack.Screen name="nucleo/[level]" options={{ title: "Núcleo" }} />
         <Stack.Screen name="licao/[id]" options={{ headerShown: false, gestureEnabled: false, animation: "slide_from_bottom" }} />
         <Stack.Screen name="unlock" options={{ title: "Destravar a Fala" }} />
         <Stack.Screen name="welcome" options={{ headerShown: false }} />

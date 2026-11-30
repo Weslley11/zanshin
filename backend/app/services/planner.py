@@ -11,6 +11,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 
+from app.content.core_words import LEVELS as CORE_LEVELS
 from app.content.en_listening import LISTENING_EN
 from app.content.india_missions import MISSIONS
 from app.content.languages import CEFR_LEVELS
@@ -31,6 +32,7 @@ ACTIVITY_INFO: dict[str, dict] = {
     "assessment": {"title_pt": "Avaliação de progresso", "min": 20, "max": 25, "skills": ["listening", "speaking", "vocabulary", "grammar"], "mode": "eval"},
     "turbo": {"title_pt": "Turbo: lembrar e falar sem medo", "min": 12, "max": 15, "skills": ["vocabulary", "fluency", "speaking"], "mode": "output"},
     "mind_map": {"title_pt": "Mapa mental", "min": 6, "max": 10, "skills": ["vocabulary", "speaking"], "mode": "output"},
+    "core_words": {"title_pt": "Núcleo do inglês falado", "min": 5, "max": 8, "skills": ["vocabulary", "speaking"], "mode": "output"},
     # Só entram no plano via DESTINATIONS[...]["extra_weights"] (destino Índia / EUA).
     "india_mission": {"title_pt": "Missão Índia", "min": 10, "max": 15, "skills": ["vocabulary", "speaking", "listening"], "mode": "output"},
     "us_mission": {"title_pt": "Missão Wisconsin (EUA)", "min": 10, "max": 15, "skills": ["vocabulary", "speaking", "listening"], "mode": "output"},
@@ -39,15 +41,17 @@ ACTIVITY_INFO: dict[str, dict] = {
 }
 
 # Tipos que só existem em inglês (conteúdo escrito para o inglês).
-EN_ONLY = {"mind_map", "india_mission", "us_mission"}
+EN_ONLY = {"mind_map", "india_mission", "us_mission", "core_words"}
 # Peso dos destinos extras (ex.: Índia + EUA) em relação ao destino principal.
 EXTRA_DEST_FACTOR = 0.6
 
 PHASE_WEIGHTS: dict[int, dict[str, float]] = {
     1: {"vocab_review": 0.15, "listening": 0.24, "shadowing": 0.10, "quick_response": 0.12, "sentence_building": 0.12,
-        "think_in_english": 0.06, "conversation": 0.11, "scenario": 0.07, "error_review": 0.03, "turbo": 0.10, "mind_map": 0.07},
+        "think_in_english": 0.06, "conversation": 0.11, "scenario": 0.07, "error_review": 0.03, "turbo": 0.10, "mind_map": 0.07,
+        "core_words": 0.08},
     2: {"vocab_review": 0.11, "listening": 0.19, "shadowing": 0.07, "quick_response": 0.08, "sentence_building": 0.05,
-        "think_in_english": 0.05, "conversation": 0.17, "scenario": 0.22, "error_review": 0.06, "turbo": 0.08, "mind_map": 0.05},
+        "think_in_english": 0.05, "conversation": 0.17, "scenario": 0.22, "error_review": 0.06, "turbo": 0.08, "mind_map": 0.05,
+        "core_words": 0.03},
     3: {"vocab_review": 0.08, "listening": 0.14, "shadowing": 0.05, "quick_response": 0.06, "sentence_building": 0.02,
         "think_in_english": 0.05, "conversation": 0.26, "scenario": 0.29, "error_review": 0.05, "turbo": 0.06, "mind_map": 0.04},
 }
@@ -365,6 +369,13 @@ def generate(
                 params["map_id"] = m["id"]
                 params["mode"] = "rebuild" if rebuild else "learn"
                 title = f"Reconstruir de memória: {m['title_pt']}" if rebuild else f"Mapa mental: {m['title_pt']}"
+            elif t == "core_words":
+                k = rotation.get("core_count", 0)
+                rotation["core_count"] = k + 1
+                lv = CORE_LEVELS[k % len(CORE_LEVELS)]
+                params["level"] = lv["level"]
+                title = (f"Núcleo do inglês falado {lv['level']}: {lv['title_pt']}" if k < len(CORE_LEVELS)
+                         else f"Revisar núcleo {lv['level']}: {lv['title_pt']}")
             elif t == "assessment":
                 params["kind"] = "placement" if (day == 1 and not placement_done) else "checkpoint"
                 title = "Avaliação inicial" if params["kind"] == "placement" else f"Avaliação de progresso (dia {day})"

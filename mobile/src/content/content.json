@@ -14467,6 +14467,1486 @@
    ]
   }
  ],
+ "core_words": {
+  "levels": [
+   {
+    "level": 1,
+    "title_pt": "Pessoas e o básico",
+    "icon": "people",
+    "words": [
+     {
+      "id": "cw001",
+      "en": "I",
+      "pt": "eu",
+      "ex_en": "I think so.",
+      "ex_pt": "Acho que sim."
+     },
+     {
+      "id": "cw002",
+      "en": "you",
+      "pt": "você",
+      "ex_en": "Can you help me?",
+      "ex_pt": "Você pode me ajudar?"
+     },
+     {
+      "id": "cw003",
+      "en": "it",
+      "pt": "isso / ele, ela (coisa)",
+      "ex_en": "It's okay.",
+      "ex_pt": "Está tudo bem."
+     },
+     {
+      "id": "cw004",
+      "en": "we",
+      "pt": "nós",
+      "ex_en": "We need more time.",
+      "ex_pt": "Precisamos de mais tempo."
+     },
+     {
+      "id": "cw005",
+      "en": "they",
+      "pt": "eles, elas",
+      "ex_en": "They're in a meeting.",
+      "ex_pt": "Eles estão em reunião."
+     },
+     {
+      "id": "cw006",
+      "en": "he",
+      "pt": "ele",
+      "ex_en": "He's my manager.",
+      "ex_pt": "Ele é meu gerente."
+     },
+     {
+      "id": "cw007",
+      "en": "she",
+      "pt": "ela",
+      "ex_en": "She's on her way.",
+      "ex_pt": "Ela está a caminho."
+     },
+     {
+      "id": "cw008",
+      "en": "the",
+      "pt": "o, a, os, as",
+      "ex_en": "The meeting is at ten.",
+      "ex_pt": "A reunião é às dez."
+     },
+     {
+      "id": "cw009",
+      "en": "a",
+      "pt": "um, uma",
+      "ex_en": "I have a question.",
+      "ex_pt": "Tenho uma pergunta."
+     },
+     {
+      "id": "cw010",
+      "en": "and",
+      "pt": "e",
+      "ex_en": "My team and I will be there.",
+      "ex_pt": "Minha equipe e eu estaremos lá."
+     },
+     {
+      "id": "cw011",
+      "en": "to",
+      "pt": "para / (antes de verbo)",
+      "ex_en": "I need to go.",
+      "ex_pt": "Preciso ir."
+     },
+     {
+      "id": "cw012",
+      "en": "is",
+      "pt": "é / está",
+      "ex_en": "Where is the restroom?",
+      "ex_pt": "Onde fica o banheiro?"
+     },
+     {
+      "id": "cw013",
+      "en": "yes",
+      "pt": "sim",
+      "ex_en": "Yes, of course.",
+      "ex_pt": "Sim, claro."
+     },
+     {
+      "id": "cw014",
+      "en": "no",
+      "pt": "não",
+      "ex_en": "No problem.",
+      "ex_pt": "Sem problema."
+     },
+     {
+      "id": "cw015",
+      "en": "not",
+      "pt": "não (dentro da frase)",
+      "ex_en": "I'm not sure.",
+      "ex_pt": "Não tenho certeza."
+     },
+     {
+      "id": "cw016",
+      "en": "that",
+      "pt": "isso, aquilo / que",
+      "ex_en": "That's right.",
+      "ex_pt": "Isso mesmo."
+     },
+     {
+      "id": "cw017",
+      "en": "this",
+      "pt": "este, esta, isto",
+      "ex_en": "Is this seat taken?",
+      "ex_pt": "Este lugar está ocupado?"
+     },
+     {
+      "id": "cw018",
+      "en": "what",
+      "pt": "o que, qual",
+      "ex_en": "What do you mean?",
+      "ex_pt": "Como assim?"
+     },
+     {
+      "id": "cw019",
+      "en": "do",
+      "pt": "fazer / (auxiliar de pergunta)",
+      "ex_en": "What do you do?",
+      "ex_pt": "O que você faz (de trabalho)?"
+     },
+     {
+      "id": "cw020",
+      "en": "have",
+      "pt": "ter",
+      "ex_en": "Do you have a minute?",
+      "ex_pt": "Você tem um minuto?"
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "title_pt": "Verbos que mais aparecem",
+    "icon": "flash",
+    "words": [
+     {
+      "id": "cw021",
+      "en": "be",
+      "pt": "ser, estar",
+      "ex_en": "I'll be there at nine.",
+      "ex_pt": "Estarei lá às nove."
+     },
+     {
+      "id": "cw022",
+      "en": "can",
+      "pt": "poder, conseguir",
+      "ex_en": "Can I ask you something?",
+      "ex_pt": "Posso te perguntar uma coisa?"
+     },
+     {
+      "id": "cw023",
+      "en": "will",
+      "pt": "(futuro)",
+      "ex_en": "I will call you later.",
+      "ex_pt": "Eu te ligo mais tarde."
+     },
+     {
+      "id": "cw024",
+      "en": "would",
+      "pt": "(condicional / pedido educado)",
+      "ex_en": "I would like a coffee, please.",
+      "ex_pt": "Eu gostaria de um café, por favor."
+     },
+     {
+      "id": "cw025",
+      "en": "get",
+      "pt": "pegar, conseguir, receber",
+      "ex_en": "I'll get back to you.",
+      "ex_pt": "Eu te dou um retorno."
+     },
+     {
+      "id": "cw026",
+      "en": "go",
+      "pt": "ir",
+      "ex_en": "Let's go.",
+      "ex_pt": "Vamos."
+     },
+     {
+      "id": "cw027",
+      "en": "know",
+      "pt": "saber, conhecer",
+      "ex_en": "I don't know yet.",
+      "ex_pt": "Ainda não sei."
+     },
+     {
+      "id": "cw028",
+      "en": "think",
+      "pt": "pensar, achar",
+      "ex_en": "What do you think?",
+      "ex_pt": "O que você acha?"
+     },
+     {
+      "id": "cw029",
+      "en": "want",
+      "pt": "querer",
+      "ex_en": "Do you want to join us?",
+      "ex_pt": "Quer se juntar a nós?"
+     },
+     {
+      "id": "cw030",
+      "en": "see",
+      "pt": "ver",
+      "ex_en": "See you tomorrow.",
+      "ex_pt": "Até amanhã."
+     },
+     {
+      "id": "cw031",
+      "en": "say",
+      "pt": "dizer",
+      "ex_en": "Could you say that again?",
+      "ex_pt": "Você pode repetir?"
+     },
+     {
+      "id": "cw032",
+      "en": "mean",
+      "pt": "querer dizer",
+      "ex_en": "I mean the second option.",
+      "ex_pt": "Quero dizer a segunda opção."
+     },
+     {
+      "id": "cw033",
+      "en": "like",
+      "pt": "gostar / tipo, como",
+      "ex_en": "Do you like it here?",
+      "ex_pt": "Você gosta daqui?"
+     },
+     {
+      "id": "cw034",
+      "en": "need",
+      "pt": "precisar",
+      "ex_en": "Do you need any help?",
+      "ex_pt": "Precisa de ajuda?"
+     },
+     {
+      "id": "cw035",
+      "en": "make",
+      "pt": "fazer, criar",
+      "ex_en": "Let's make a plan.",
+      "ex_pt": "Vamos fazer um plano."
+     },
+     {
+      "id": "cw036",
+      "en": "take",
+      "pt": "levar, pegar, demorar",
+      "ex_en": "It takes about an hour.",
+      "ex_pt": "Leva cerca de uma hora."
+     },
+     {
+      "id": "cw037",
+      "en": "come",
+      "pt": "vir",
+      "ex_en": "Come with me.",
+      "ex_pt": "Venha comigo."
+     },
+     {
+      "id": "cw038",
+      "en": "look",
+      "pt": "olhar, parecer",
+      "ex_en": "Let me take a look.",
+      "ex_pt": "Deixa eu dar uma olhada."
+     },
+     {
+      "id": "cw039",
+      "en": "let",
+      "pt": "deixar",
+      "ex_en": "Let me check.",
+      "ex_pt": "Deixa eu verificar."
+     },
+     {
+      "id": "cw040",
+      "en": "give",
+      "pt": "dar",
+      "ex_en": "Give me a second.",
+      "ex_pt": "Me dá um segundo."
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "title_pt": "Conectores e reações",
+    "icon": "git-merge",
+    "words": [
+     {
+      "id": "cw041",
+      "en": "but",
+      "pt": "mas",
+      "ex_en": "It's good, but it's expensive.",
+      "ex_pt": "É bom, mas é caro."
+     },
+     {
+      "id": "cw042",
+      "en": "so",
+      "pt": "então / tão",
+      "ex_en": "So, what's the plan?",
+      "ex_pt": "Então, qual é o plano?"
+     },
+     {
+      "id": "cw043",
+      "en": "because",
+      "pt": "porque",
+      "ex_en": "I'm late because of the traffic.",
+      "ex_pt": "Estou atrasado por causa do trânsito."
+     },
+     {
+      "id": "cw044",
+      "en": "if",
+      "pt": "se",
+      "ex_en": "If you have time, call me.",
+      "ex_pt": "Se tiver tempo, me liga."
+     },
+     {
+      "id": "cw045",
+      "en": "or",
+      "pt": "ou",
+      "ex_en": "Coffee or tea?",
+      "ex_pt": "Café ou chá?"
+     },
+     {
+      "id": "cw046",
+      "en": "well",
+      "pt": "bem / bom (pensando)",
+      "ex_en": "Well, it depends.",
+      "ex_pt": "Bom, depende."
+     },
+     {
+      "id": "cw047",
+      "en": "oh",
+      "pt": "ah, oh",
+      "ex_en": "Oh, I see.",
+      "ex_pt": "Ah, entendi."
+     },
+     {
+      "id": "cw048",
+      "en": "okay",
+      "pt": "ok, certo",
+      "ex_en": "Okay, sounds good.",
+      "ex_pt": "Ok, combinado."
+     },
+     {
+      "id": "cw049",
+      "en": "yeah",
+      "pt": "é, sim (informal)",
+      "ex_en": "Yeah, I know.",
+      "ex_pt": "É, eu sei."
+     },
+     {
+      "id": "cw050",
+      "en": "right",
+      "pt": "certo / direita",
+      "ex_en": "You're right.",
+      "ex_pt": "Você tem razão."
+     },
+     {
+      "id": "cw051",
+      "en": "just",
+      "pt": "só / acabar de",
+      "ex_en": "I just arrived.",
+      "ex_pt": "Acabei de chegar."
+     },
+     {
+      "id": "cw052",
+      "en": "really",
+      "pt": "mesmo, de verdade",
+      "ex_en": "Really? That's great!",
+      "ex_pt": "Sério? Que ótimo!"
+     },
+     {
+      "id": "cw053",
+      "en": "actually",
+      "pt": "na verdade",
+      "ex_en": "Actually, I have a better idea.",
+      "ex_pt": "Na verdade, tenho uma ideia melhor."
+     },
+     {
+      "id": "cw054",
+      "en": "maybe",
+      "pt": "talvez",
+      "ex_en": "Maybe next week.",
+      "ex_pt": "Talvez semana que vem."
+     },
+     {
+      "id": "cw055",
+      "en": "also",
+      "pt": "também",
+      "ex_en": "I also need the report.",
+      "ex_pt": "Também preciso do relatório."
+     },
+     {
+      "id": "cw056",
+      "en": "then",
+      "pt": "depois, então",
+      "ex_en": "First the meeting, then lunch.",
+      "ex_pt": "Primeiro a reunião, depois o almoço."
+     },
+     {
+      "id": "cw057",
+      "en": "now",
+      "pt": "agora",
+      "ex_en": "I'm busy right now.",
+      "ex_pt": "Estou ocupado agora."
+     },
+     {
+      "id": "cw058",
+      "en": "here",
+      "pt": "aqui",
+      "ex_en": "I'm here for the meeting.",
+      "ex_pt": "Estou aqui para a reunião."
+     },
+     {
+      "id": "cw059",
+      "en": "there",
+      "pt": "lá / (existe)",
+      "ex_en": "Is there a pharmacy near here?",
+      "ex_pt": "Tem uma farmácia aqui perto?"
+     },
+     {
+      "id": "cw060",
+      "en": "again",
+      "pt": "de novo",
+      "ex_en": "Can you explain it again?",
+      "ex_pt": "Pode explicar de novo?"
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "title_pt": "Perguntas e preposições",
+    "icon": "help-circle",
+    "words": [
+     {
+      "id": "cw061",
+      "en": "who",
+      "pt": "quem",
+      "ex_en": "Who's in charge?",
+      "ex_pt": "Quem é o responsável?"
+     },
+     {
+      "id": "cw062",
+      "en": "where",
+      "pt": "onde",
+      "ex_en": "Where are you from?",
+      "ex_pt": "De onde você é?"
+     },
+     {
+      "id": "cw063",
+      "en": "when",
+      "pt": "quando",
+      "ex_en": "When does it start?",
+      "ex_pt": "Quando começa?"
+     },
+     {
+      "id": "cw064",
+      "en": "why",
+      "pt": "por que",
+      "ex_en": "Why not?",
+      "ex_pt": "Por que não?"
+     },
+     {
+      "id": "cw065",
+      "en": "how",
+      "pt": "como",
+      "ex_en": "How was your weekend?",
+      "ex_pt": "Como foi seu fim de semana?"
+     },
+     {
+      "id": "cw066",
+      "en": "which",
+      "pt": "qual",
+      "ex_en": "Which one is better?",
+      "ex_pt": "Qual é melhor?"
+     },
+     {
+      "id": "cw067",
+      "en": "much",
+      "pt": "muito (incontável) / quanto",
+      "ex_en": "How much is it?",
+      "ex_pt": "Quanto custa?"
+     },
+     {
+      "id": "cw068",
+      "en": "many",
+      "pt": "muitos / quantos",
+      "ex_en": "How many people are coming?",
+      "ex_pt": "Quantas pessoas vêm?"
+     },
+     {
+      "id": "cw069",
+      "en": "more",
+      "pt": "mais",
+      "ex_en": "Could you tell me more?",
+      "ex_pt": "Você pode me contar mais?"
+     },
+     {
+      "id": "cw070",
+      "en": "some",
+      "pt": "algum, um pouco",
+      "ex_en": "I need some water.",
+      "ex_pt": "Preciso de um pouco de água."
+     },
+     {
+      "id": "cw071",
+      "en": "any",
+      "pt": "algum, nenhum (em perguntas e negações)",
+      "ex_en": "Do you have any questions?",
+      "ex_pt": "Vocês têm alguma pergunta?"
+     },
+     {
+      "id": "cw072",
+      "en": "all",
+      "pt": "todo, tudo",
+      "ex_en": "That's all for today.",
+      "ex_pt": "É isso por hoje."
+     },
+     {
+      "id": "cw073",
+      "en": "about",
+      "pt": "sobre / cerca de",
+      "ex_en": "What is it about?",
+      "ex_pt": "É sobre o quê?"
+     },
+     {
+      "id": "cw074",
+      "en": "from",
+      "pt": "de (origem)",
+      "ex_en": "I'm from Brazil.",
+      "ex_pt": "Sou do Brasil."
+     },
+     {
+      "id": "cw075",
+      "en": "with",
+      "pt": "com",
+      "ex_en": "I agree with you.",
+      "ex_pt": "Concordo com você."
+     },
+     {
+      "id": "cw076",
+      "en": "for",
+      "pt": "para, por",
+      "ex_en": "Thanks for your help.",
+      "ex_pt": "Obrigado pela ajuda."
+     },
+     {
+      "id": "cw077",
+      "en": "in",
+      "pt": "em, dentro",
+      "ex_en": "The office is in the city center.",
+      "ex_pt": "O escritório fica no centro."
+     },
+     {
+      "id": "cw078",
+      "en": "on",
+      "pt": "em, sobre",
+      "ex_en": "I'm on a call.",
+      "ex_pt": "Estou em uma call."
+     },
+     {
+      "id": "cw079",
+      "en": "at",
+      "pt": "em (lugar/hora)",
+      "ex_en": "See you at the hotel.",
+      "ex_pt": "Te vejo no hotel."
+     },
+     {
+      "id": "cw080",
+      "en": "of",
+      "pt": "de",
+      "ex_en": "He's one of my colleagues.",
+      "ex_pt": "Ele é um dos meus colegas."
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "title_pt": "Tempo",
+    "icon": "time",
+    "words": [
+     {
+      "id": "cw081",
+      "en": "time",
+      "pt": "tempo, hora, vez",
+      "ex_en": "What time is it?",
+      "ex_pt": "Que horas são?"
+     },
+     {
+      "id": "cw082",
+      "en": "today",
+      "pt": "hoje",
+      "ex_en": "Can we finish it today?",
+      "ex_pt": "Conseguimos terminar hoje?"
+     },
+     {
+      "id": "cw083",
+      "en": "tomorrow",
+      "pt": "amanhã",
+      "ex_en": "Let's talk tomorrow.",
+      "ex_pt": "Vamos conversar amanhã."
+     },
+     {
+      "id": "cw084",
+      "en": "yesterday",
+      "pt": "ontem",
+      "ex_en": "I sent it yesterday.",
+      "ex_pt": "Mandei ontem."
+     },
+     {
+      "id": "cw085",
+      "en": "week",
+      "pt": "semana",
+      "ex_en": "I'm here for a week.",
+      "ex_pt": "Fico aqui uma semana."
+     },
+     {
+      "id": "cw086",
+      "en": "day",
+      "pt": "dia",
+      "ex_en": "Have a nice day!",
+      "ex_pt": "Tenha um ótimo dia!"
+     },
+     {
+      "id": "cw087",
+      "en": "morning",
+      "pt": "manhã",
+      "ex_en": "Good morning, everyone.",
+      "ex_pt": "Bom dia, pessoal."
+     },
+     {
+      "id": "cw088",
+      "en": "minute",
+      "pt": "minuto",
+      "ex_en": "Wait a minute.",
+      "ex_pt": "Espera um minuto."
+     },
+     {
+      "id": "cw089",
+      "en": "hour",
+      "pt": "hora (duração)",
+      "ex_en": "The flight is in two hours.",
+      "ex_pt": "O voo é daqui a duas horas."
+     },
+     {
+      "id": "cw090",
+      "en": "later",
+      "pt": "mais tarde, depois",
+      "ex_en": "Talk to you later.",
+      "ex_pt": "Falamos depois."
+     },
+     {
+      "id": "cw091",
+      "en": "soon",
+      "pt": "logo, em breve",
+      "ex_en": "See you soon.",
+      "ex_pt": "Até logo."
+     },
+     {
+      "id": "cw092",
+      "en": "early",
+      "pt": "cedo",
+      "ex_en": "I'll leave early today.",
+      "ex_pt": "Vou sair cedo hoje."
+     },
+     {
+      "id": "cw093",
+      "en": "late",
+      "pt": "tarde, atrasado",
+      "ex_en": "Sorry I'm late.",
+      "ex_pt": "Desculpe o atraso."
+     },
+     {
+      "id": "cw094",
+      "en": "before",
+      "pt": "antes",
+      "ex_en": "Call me before you leave.",
+      "ex_pt": "Me liga antes de sair."
+     },
+     {
+      "id": "cw095",
+      "en": "after",
+      "pt": "depois",
+      "ex_en": "Let's meet after lunch.",
+      "ex_pt": "Vamos nos encontrar depois do almoço."
+     },
+     {
+      "id": "cw096",
+      "en": "always",
+      "pt": "sempre",
+      "ex_en": "He's always on time.",
+      "ex_pt": "Ele sempre chega na hora."
+     },
+     {
+      "id": "cw097",
+      "en": "never",
+      "pt": "nunca",
+      "ex_en": "I've never been there.",
+      "ex_pt": "Nunca fui lá."
+     },
+     {
+      "id": "cw098",
+      "en": "sometimes",
+      "pt": "às vezes",
+      "ex_en": "Sometimes I work from home.",
+      "ex_pt": "Às vezes trabalho de casa."
+     },
+     {
+      "id": "cw099",
+      "en": "still",
+      "pt": "ainda",
+      "ex_en": "I'm still working on it.",
+      "ex_pt": "Ainda estou trabalhando nisso."
+     },
+     {
+      "id": "cw100",
+      "en": "already",
+      "pt": "já",
+      "ex_en": "I've already done it.",
+      "ex_pt": "Já fiz."
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "title_pt": "Pessoas e coisas",
+    "icon": "cube",
+    "words": [
+     {
+      "id": "cw101",
+      "en": "people",
+      "pt": "pessoas",
+      "ex_en": "How many people work here?",
+      "ex_pt": "Quantas pessoas trabalham aqui?"
+     },
+     {
+      "id": "cw102",
+      "en": "thing",
+      "pt": "coisa",
+      "ex_en": "One more thing.",
+      "ex_pt": "Mais uma coisa."
+     },
+     {
+      "id": "cw103",
+      "en": "something",
+      "pt": "alguma coisa",
+      "ex_en": "Something's wrong.",
+      "ex_pt": "Tem algo errado."
+     },
+     {
+      "id": "cw104",
+      "en": "anything",
+      "pt": "qualquer coisa / alguma coisa (pergunta)",
+      "ex_en": "Do you need anything else?",
+      "ex_pt": "Precisa de mais alguma coisa?"
+     },
+     {
+      "id": "cw105",
+      "en": "nothing",
+      "pt": "nada",
+      "ex_en": "Nothing to worry about.",
+      "ex_pt": "Nada com que se preocupar."
+     },
+     {
+      "id": "cw106",
+      "en": "everything",
+      "pt": "tudo",
+      "ex_en": "Everything is fine.",
+      "ex_pt": "Está tudo certo."
+     },
+     {
+      "id": "cw107",
+      "en": "someone",
+      "pt": "alguém",
+      "ex_en": "Someone is waiting for you.",
+      "ex_pt": "Tem alguém esperando por você."
+     },
+     {
+      "id": "cw108",
+      "en": "way",
+      "pt": "jeito, caminho",
+      "ex_en": "Which way is the station?",
+      "ex_pt": "Para que lado fica a estação?"
+     },
+     {
+      "id": "cw109",
+      "en": "place",
+      "pt": "lugar",
+      "ex_en": "This place is great.",
+      "ex_pt": "Este lugar é ótimo."
+     },
+     {
+      "id": "cw110",
+      "en": "work",
+      "pt": "trabalho / trabalhar",
+      "ex_en": "I'm here for work.",
+      "ex_pt": "Estou aqui a trabalho."
+     },
+     {
+      "id": "cw111",
+      "en": "home",
+      "pt": "casa, lar",
+      "ex_en": "I'm going home.",
+      "ex_pt": "Vou para casa."
+     },
+     {
+      "id": "cw112",
+      "en": "money",
+      "pt": "dinheiro",
+      "ex_en": "I need to change some money.",
+      "ex_pt": "Preciso trocar dinheiro."
+     },
+     {
+      "id": "cw113",
+      "en": "problem",
+      "pt": "problema",
+      "ex_en": "What's the problem?",
+      "ex_pt": "Qual é o problema?"
+     },
+     {
+      "id": "cw114",
+      "en": "question",
+      "pt": "pergunta",
+      "ex_en": "Good question.",
+      "ex_pt": "Boa pergunta."
+     },
+     {
+      "id": "cw115",
+      "en": "idea",
+      "pt": "ideia",
+      "ex_en": "That's a good idea.",
+      "ex_pt": "É uma boa ideia."
+     },
+     {
+      "id": "cw116",
+      "en": "name",
+      "pt": "nome",
+      "ex_en": "What's your name?",
+      "ex_pt": "Qual é o seu nome?"
+     },
+     {
+      "id": "cw117",
+      "en": "friend",
+      "pt": "amigo",
+      "ex_en": "This is my friend.",
+      "ex_pt": "Este é meu amigo."
+     },
+     {
+      "id": "cw118",
+      "en": "team",
+      "pt": "equipe, time",
+      "ex_en": "My team is in Brazil.",
+      "ex_pt": "Minha equipe está no Brasil."
+     },
+     {
+      "id": "cw119",
+      "en": "job",
+      "pt": "trabalho, emprego, tarefa",
+      "ex_en": "Good job!",
+      "ex_pt": "Bom trabalho!"
+     },
+     {
+      "id": "cw120",
+      "en": "number",
+      "pt": "número",
+      "ex_en": "What's your phone number?",
+      "ex_pt": "Qual é o seu número de telefone?"
+     }
+    ]
+   },
+   {
+    "level": 7,
+    "title_pt": "Para descrever",
+    "icon": "color-palette",
+    "words": [
+     {
+      "id": "cw121",
+      "en": "good",
+      "pt": "bom",
+      "ex_en": "That's good to know.",
+      "ex_pt": "Bom saber."
+     },
+     {
+      "id": "cw122",
+      "en": "great",
+      "pt": "ótimo",
+      "ex_en": "That's great news!",
+      "ex_pt": "Que notícia ótima!"
+     },
+     {
+      "id": "cw123",
+      "en": "nice",
+      "pt": "legal, agradável",
+      "ex_en": "Nice to meet you.",
+      "ex_pt": "Prazer em conhecer você."
+     },
+     {
+      "id": "cw124",
+      "en": "bad",
+      "pt": "ruim",
+      "ex_en": "Not bad.",
+      "ex_pt": "Nada mal."
+     },
+     {
+      "id": "cw125",
+      "en": "big",
+      "pt": "grande",
+      "ex_en": "It's a big project.",
+      "ex_pt": "É um projeto grande."
+     },
+     {
+      "id": "cw126",
+      "en": "small",
+      "pt": "pequeno",
+      "ex_en": "Just a small change.",
+      "ex_pt": "Só uma pequena mudança."
+     },
+     {
+      "id": "cw127",
+      "en": "new",
+      "pt": "novo",
+      "ex_en": "What's new?",
+      "ex_pt": "Quais as novidades?"
+     },
+     {
+      "id": "cw128",
+      "en": "old",
+      "pt": "velho, antigo",
+      "ex_en": "How old is the machine?",
+      "ex_pt": "Quantos anos tem a máquina?"
+     },
+     {
+      "id": "cw129",
+      "en": "sure",
+      "pt": "certo, claro",
+      "ex_en": "Sure, no problem.",
+      "ex_pt": "Claro, sem problema."
+     },
+     {
+      "id": "cw130",
+      "en": "different",
+      "pt": "diferente",
+      "ex_en": "It's a little different here.",
+      "ex_pt": "Aqui é um pouco diferente."
+     },
+     {
+      "id": "cw131",
+      "en": "same",
+      "pt": "mesmo, igual",
+      "ex_en": "Same here.",
+      "ex_pt": "Comigo também."
+     },
+     {
+      "id": "cw132",
+      "en": "important",
+      "pt": "importante",
+      "ex_en": "This is very important.",
+      "ex_pt": "Isso é muito importante."
+     },
+     {
+      "id": "cw133",
+      "en": "easy",
+      "pt": "fácil",
+      "ex_en": "Take it easy.",
+      "ex_pt": "Vai com calma."
+     },
+     {
+      "id": "cw134",
+      "en": "hard",
+      "pt": "difícil / duro",
+      "ex_en": "It's hard to say.",
+      "ex_pt": "É difícil dizer."
+     },
+     {
+      "id": "cw135",
+      "en": "ready",
+      "pt": "pronto",
+      "ex_en": "Are you ready?",
+      "ex_pt": "Você está pronto?"
+     },
+     {
+      "id": "cw136",
+      "en": "busy",
+      "pt": "ocupado",
+      "ex_en": "Are you busy?",
+      "ex_pt": "Você está ocupado?"
+     },
+     {
+      "id": "cw137",
+      "en": "free",
+      "pt": "livre / grátis",
+      "ex_en": "Are you free on Friday?",
+      "ex_pt": "Você está livre na sexta?"
+     },
+     {
+      "id": "cw138",
+      "en": "fine",
+      "pt": "bem, ok",
+      "ex_en": "I'm fine, thanks.",
+      "ex_pt": "Estou bem, obrigado."
+     },
+     {
+      "id": "cw139",
+      "en": "better",
+      "pt": "melhor (comparação)",
+      "ex_en": "It's getting better.",
+      "ex_pt": "Está melhorando."
+     },
+     {
+      "id": "cw140",
+      "en": "best",
+      "pt": "o melhor",
+      "ex_en": "What's the best way to get there?",
+      "ex_pt": "Qual é o melhor jeito de chegar lá?"
+     }
+    ]
+   },
+   {
+    "level": 8,
+    "title_pt": "Verbos do dia a dia",
+    "icon": "walk",
+    "words": [
+     {
+      "id": "cw141",
+      "en": "tell",
+      "pt": "contar, dizer (a alguém)",
+      "ex_en": "Tell me more.",
+      "ex_pt": "Me conta mais."
+     },
+     {
+      "id": "cw142",
+      "en": "ask",
+      "pt": "perguntar, pedir",
+      "ex_en": "Can I ask a question?",
+      "ex_pt": "Posso fazer uma pergunta?"
+     },
+     {
+      "id": "cw143",
+      "en": "talk",
+      "pt": "conversar, falar",
+      "ex_en": "Can we talk?",
+      "ex_pt": "Podemos conversar?"
+     },
+     {
+      "id": "cw144",
+      "en": "call",
+      "pt": "ligar, chamar",
+      "ex_en": "I'll call you back.",
+      "ex_pt": "Eu te ligo de volta."
+     },
+     {
+      "id": "cw145",
+      "en": "try",
+      "pt": "tentar, experimentar",
+      "ex_en": "Let me try again.",
+      "ex_pt": "Deixa eu tentar de novo."
+     },
+     {
+      "id": "cw146",
+      "en": "help",
+      "pt": "ajudar",
+      "ex_en": "How can I help you?",
+      "ex_pt": "Como posso ajudar?"
+     },
+     {
+      "id": "cw147",
+      "en": "use",
+      "pt": "usar",
+      "ex_en": "Can I use your phone?",
+      "ex_pt": "Posso usar seu telefone?"
+     },
+     {
+      "id": "cw148",
+      "en": "find",
+      "pt": "encontrar, achar",
+      "ex_en": "I can't find my keys.",
+      "ex_pt": "Não acho minhas chaves."
+     },
+     {
+      "id": "cw149",
+      "en": "put",
+      "pt": "colocar",
+      "ex_en": "Put it on the table.",
+      "ex_pt": "Coloque na mesa."
+     },
+     {
+      "id": "cw150",
+      "en": "keep",
+      "pt": "manter, guardar",
+      "ex_en": "Keep me posted.",
+      "ex_pt": "Me mantenha informado."
+     },
+     {
+      "id": "cw151",
+      "en": "start",
+      "pt": "começar",
+      "ex_en": "Let's start.",
+      "ex_pt": "Vamos começar."
+     },
+     {
+      "id": "cw152",
+      "en": "stop",
+      "pt": "parar",
+      "ex_en": "Please stop here.",
+      "ex_pt": "Por favor, pare aqui."
+     },
+     {
+      "id": "cw153",
+      "en": "wait",
+      "pt": "esperar",
+      "ex_en": "Can you wait a moment?",
+      "ex_pt": "Pode esperar um momento?"
+     },
+     {
+      "id": "cw154",
+      "en": "feel",
+      "pt": "sentir",
+      "ex_en": "I don't feel well.",
+      "ex_pt": "Não estou me sentindo bem."
+     },
+     {
+      "id": "cw155",
+      "en": "leave",
+      "pt": "sair, deixar",
+      "ex_en": "What time do we leave?",
+      "ex_pt": "A que horas a gente sai?"
+     },
+     {
+      "id": "cw156",
+      "en": "bring",
+      "pt": "trazer",
+      "ex_en": "Can you bring the menu?",
+      "ex_pt": "Pode trazer o cardápio?"
+     },
+     {
+      "id": "cw157",
+      "en": "send",
+      "pt": "mandar, enviar",
+      "ex_en": "Please send me the file.",
+      "ex_pt": "Por favor, me mande o arquivo."
+     },
+     {
+      "id": "cw158",
+      "en": "show",
+      "pt": "mostrar",
+      "ex_en": "Can you show me how?",
+      "ex_pt": "Pode me mostrar como?"
+     },
+     {
+      "id": "cw159",
+      "en": "check",
+      "pt": "verificar, conferir",
+      "ex_en": "Could you check the price?",
+      "ex_pt": "Você pode verificar o preço?"
+     },
+     {
+      "id": "cw160",
+      "en": "understand",
+      "pt": "entender",
+      "ex_en": "I don't understand.",
+      "ex_pt": "Não entendi."
+     }
+    ]
+   },
+   {
+    "level": 9,
+    "title_pt": "De quem é + modais",
+    "icon": "key",
+    "words": [
+     {
+      "id": "cw161",
+      "en": "my",
+      "pt": "meu, minha",
+      "ex_en": "This is my first time here.",
+      "ex_pt": "É minha primeira vez aqui."
+     },
+     {
+      "id": "cw162",
+      "en": "your",
+      "pt": "seu, sua",
+      "ex_en": "What's your opinion?",
+      "ex_pt": "Qual é a sua opinião?"
+     },
+     {
+      "id": "cw163",
+      "en": "our",
+      "pt": "nosso",
+      "ex_en": "Our flight was delayed.",
+      "ex_pt": "Nosso voo atrasou."
+     },
+     {
+      "id": "cw164",
+      "en": "their",
+      "pt": "deles, delas",
+      "ex_en": "Their office is next door.",
+      "ex_pt": "O escritório deles é ao lado."
+     },
+     {
+      "id": "cw165",
+      "en": "his",
+      "pt": "dele",
+      "ex_en": "What's his email?",
+      "ex_pt": "Qual é o e-mail dele?"
+     },
+     {
+      "id": "cw166",
+      "en": "her",
+      "pt": "dela / ela (objeto)",
+      "ex_en": "I'll talk to her.",
+      "ex_pt": "Vou falar com ela."
+     },
+     {
+      "id": "cw167",
+      "en": "me",
+      "pt": "me, mim",
+      "ex_en": "Excuse me.",
+      "ex_pt": "Com licença."
+     },
+     {
+      "id": "cw168",
+      "en": "us",
+      "pt": "nos, a gente",
+      "ex_en": "Join us for lunch!",
+      "ex_pt": "Almoce com a gente!"
+     },
+     {
+      "id": "cw169",
+      "en": "them",
+      "pt": "eles (objeto)",
+      "ex_en": "I'll ask them.",
+      "ex_pt": "Vou perguntar para eles."
+     },
+     {
+      "id": "cw170",
+      "en": "him",
+      "pt": "ele (objeto)",
+      "ex_en": "Do you know him?",
+      "ex_pt": "Você conhece ele?"
+     },
+     {
+      "id": "cw171",
+      "en": "could",
+      "pt": "poderia",
+      "ex_en": "Could you speak more slowly?",
+      "ex_pt": "Você poderia falar mais devagar?"
+     },
+     {
+      "id": "cw172",
+      "en": "should",
+      "pt": "deveria",
+      "ex_en": "What should I do?",
+      "ex_pt": "O que eu devo fazer?"
+     },
+     {
+      "id": "cw173",
+      "en": "must",
+      "pt": "deve (certeza / obrigação)",
+      "ex_en": "You must be tired.",
+      "ex_pt": "Você deve estar cansado."
+     },
+     {
+      "id": "cw174",
+      "en": "might",
+      "pt": "pode ser que",
+      "ex_en": "It might rain later.",
+      "ex_pt": "Pode chover mais tarde."
+     },
+     {
+      "id": "cw175",
+      "en": "may",
+      "pt": "poder (formal)",
+      "ex_en": "May I come in?",
+      "ex_pt": "Posso entrar?"
+     },
+     {
+      "id": "cw176",
+      "en": "have to",
+      "pt": "ter que",
+      "ex_en": "I have to go now.",
+      "ex_pt": "Tenho que ir agora."
+     },
+     {
+      "id": "cw177",
+      "en": "going to",
+      "pt": "ir (futuro)",
+      "ex_en": "I'm going to send it today.",
+      "ex_pt": "Vou mandar hoje."
+     },
+     {
+      "id": "cw178",
+      "en": "got",
+      "pt": "peguei, entendi / tenho",
+      "ex_en": "I got it.",
+      "ex_pt": "Entendi."
+     },
+     {
+      "id": "cw179",
+      "en": "been",
+      "pt": "estado, ido (particípio)",
+      "ex_en": "Have you been here before?",
+      "ex_pt": "Você já esteve aqui antes?"
+     },
+     {
+      "id": "cw180",
+      "en": "did",
+      "pt": "fez / (auxiliar do passado)",
+      "ex_en": "Did you get my email?",
+      "ex_pt": "Você recebeu meu e-mail?"
+     }
+    ]
+   },
+   {
+    "level": 10,
+    "title_pt": "Cola da conversa",
+    "icon": "chatbubbles",
+    "words": [
+     {
+      "id": "cw181",
+      "en": "please",
+      "pt": "por favor",
+      "ex_en": "Can I have the check, please?",
+      "ex_pt": "A conta, por favor."
+     },
+     {
+      "id": "cw182",
+      "en": "thanks",
+      "pt": "obrigado",
+      "ex_en": "Thanks for coming.",
+      "ex_pt": "Obrigado por vir."
+     },
+     {
+      "id": "cw183",
+      "en": "sorry",
+      "pt": "desculpe",
+      "ex_en": "Sorry, I didn't catch that.",
+      "ex_pt": "Desculpe, não peguei o que você disse."
+     },
+     {
+      "id": "cw184",
+      "en": "hi",
+      "pt": "oi",
+      "ex_en": "Hi, how are you?",
+      "ex_pt": "Oi, tudo bem?"
+     },
+     {
+      "id": "cw185",
+      "en": "bye",
+      "pt": "tchau",
+      "ex_en": "Bye, have a good one!",
+      "ex_pt": "Tchau, até mais!"
+     },
+     {
+      "id": "cw186",
+      "en": "kind of",
+      "pt": "meio, um pouco",
+      "ex_en": "It's kind of complicated.",
+      "ex_pt": "É meio complicado."
+     },
+     {
+      "id": "cw187",
+      "en": "a lot",
+      "pt": "muito",
+      "ex_en": "I learned a lot.",
+      "ex_pt": "Aprendi muito."
+     },
+     {
+      "id": "cw188",
+      "en": "a little",
+      "pt": "um pouco",
+      "ex_en": "I speak a little English.",
+      "ex_pt": "Falo um pouco de inglês."
+     },
+     {
+      "id": "cw189",
+      "en": "probably",
+      "pt": "provavelmente",
+      "ex_en": "I'll probably be late.",
+      "ex_pt": "Provavelmente vou me atrasar."
+     },
+     {
+      "id": "cw190",
+      "en": "exactly",
+      "pt": "exatamente",
+      "ex_en": "Exactly!",
+      "ex_pt": "Exatamente!"
+     },
+     {
+      "id": "cw191",
+      "en": "of course",
+      "pt": "claro",
+      "ex_en": "Of course, go ahead.",
+      "ex_pt": "Claro, pode ir."
+     },
+     {
+      "id": "cw192",
+      "en": "anyway",
+      "pt": "enfim, de qualquer forma",
+      "ex_en": "Anyway, let's move on.",
+      "ex_pt": "Enfim, vamos em frente."
+     },
+     {
+      "id": "cw193",
+      "en": "together",
+      "pt": "juntos",
+      "ex_en": "Let's have lunch together.",
+      "ex_pt": "Vamos almoçar juntos."
+     },
+     {
+      "id": "cw194",
+      "en": "enough",
+      "pt": "suficiente, chega",
+      "ex_en": "That's enough for today.",
+      "ex_pt": "Já chega por hoje."
+     },
+     {
+      "id": "cw195",
+      "en": "else",
+      "pt": "mais, outro",
+      "ex_en": "What else do you need?",
+      "ex_pt": "Do que mais você precisa?"
+     },
+     {
+      "id": "cw196",
+      "en": "too",
+      "pt": "também / demais",
+      "ex_en": "Me too.",
+      "ex_pt": "Eu também."
+     },
+     {
+      "id": "cw197",
+      "en": "very",
+      "pt": "muito (antes de adjetivo)",
+      "ex_en": "Thank you very much.",
+      "ex_pt": "Muito obrigado."
+     },
+     {
+      "id": "cw198",
+      "en": "only",
+      "pt": "só, apenas",
+      "ex_en": "It's only five minutes away.",
+      "ex_pt": "Fica a só cinco minutos."
+     },
+     {
+      "id": "cw199",
+      "en": "other",
+      "pt": "outro",
+      "ex_en": "The other one, please.",
+      "ex_pt": "O outro, por favor."
+     },
+     {
+      "id": "cw200",
+      "en": "next",
+      "pt": "próximo",
+      "ex_en": "See you next week.",
+      "ex_pt": "Até a semana que vem."
+     }
+    ]
+   }
+  ],
+  "evidence_pt": [
+   "Poucas palavras aparecem o tempo todo: os 100 lemas mais frequentes somam cerca de metade das palavras de um grande corpus de inglês (Oxford English Corpus).",
+   "Isso não quer dizer entender 50% ou 80% da conversa: para compreender bem a fala, estudos indicam ~95% das palavras conhecidas, o que pede 2.000–3.000 famílias de palavras (van Zeeland & Schmitt, 2012).",
+   "Por isso aqui cada palavra vem dentro de uma frase pronta. Você treina a frase inteira em voz alta, que é o que vai usar.",
+   "Estas 200 são a base. O resto do vocabulário vem das Missões, dos Mapas, do Guia e da Revisão."
+  ]
+ },
  "speaking_check": {
   "prompts": [
    {
@@ -19628,6 +21108,16 @@
     ],
     "mode": "output"
    },
+   "core_words": {
+    "title_pt": "Núcleo do inglês falado",
+    "min": 5,
+    "max": 8,
+    "skills": [
+     "vocabulary",
+     "speaking"
+    ],
+    "mode": "output"
+   },
    "india_mission": {
     "title_pt": "Missão Índia",
     "min": 10,
@@ -19673,7 +21163,8 @@
     "scenario": 0.07,
     "error_review": 0.03,
     "turbo": 0.1,
-    "mind_map": 0.07
+    "mind_map": 0.07,
+    "core_words": 0.08
    },
    "2": {
     "vocab_review": 0.11,
@@ -19686,7 +21177,8 @@
     "scenario": 0.22,
     "error_review": 0.06,
     "turbo": 0.08,
-    "mind_map": 0.05
+    "mind_map": 0.05,
+    "core_words": 0.03
    },
    "3": {
     "vocab_review": 0.08,
@@ -19842,6 +21334,7 @@
    }
   },
   "en_only": [
+   "core_words",
    "india_mission",
    "mind_map",
    "us_mission"

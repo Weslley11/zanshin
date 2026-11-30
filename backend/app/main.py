@@ -19,6 +19,7 @@ from app.jobs import purge_expired_recordings
 from app.routers import (
     auth,
     content,
+    core_words,
     course,
     documents,
     learning,
@@ -91,7 +92,7 @@ def create_app() -> FastAPI:
     async def health() -> dict:
         return {"status": "ok"}
 
-    for r in (auth.router, me.router, content.router, learning.router, missions.router, mind_maps.router, speaking.router, speech_guide.router, course.router, tutor.router, speech.router,
+    for r in (auth.router, me.router, content.router, learning.router, missions.router, mind_maps.router, speaking.router, speech_guide.router, core_words.router, course.router, tutor.router, speech.router,
               documents.router):
         app.include_router(r, prefix=settings.api_prefix)
     return app
